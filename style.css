@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #222;
+  color: #fff;
+  font-family: "Montserrat";
+}
+
+.light {
+  background-color: #eee;
+  color: #222;
+}
+
+header {
+  background-color: #111;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.light header {
+  background-color: #ddd;
+}
+
+.funcao {
+  font-size: 26px;
+  line-height: 100%;
+}
+
+section,
+footer {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+section {
+  border-bottom: 1px solid #555;
+}
+
+ul,
+ol {
+  margin-left: 20px;
+}
+
+.Habilidade {
+  display: flex;
+  gap: 40px;
+}
+
+.habilidades {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Projeto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.Projetos {
+  display: flex;
+  gap: 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  transition: color 0.2s linear;
+}
+
+a:hover {
+  color: lightblue;
+}
+
+.light a:hover {
+  color: #555;
+}
+
+footer {
+  align-items: center;
+  text-align: center;
+}
+
+.amarelo {
+  color: yellow;
+}
+
+.vermelho {
+  color: red;
+}
+
+button {
+  padding: 5px 15px;
+  border-radius: 1000px;
+  border: none;
+  background-color: #eee;
+  transition: background-color 0.2s linear;
+  cursor: pointer;
+}
+
+.light button {
+  background-color: #aaa;
+  color: white;
+}
+
+button:hover {
+  background-color: #bbb;
+}
+
+.light button:hover {
+  background-color: #777;
+}
+
+.ocultar {
+  display: none;
+}
+
+.ocultar.visivel {
+  display: block;
+}
+
+.Projetos {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.Projeto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+
+.Projeto h3 {
+  font-size: 18px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.Projeto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.Projeto a {
+  margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+  .Projetos {
+    flex-direction: column;
+  }
+}
