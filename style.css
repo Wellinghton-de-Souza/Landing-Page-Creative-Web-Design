@@ -171,3 +171,19 @@ button:hover {
     flex-direction: column;
   }
 }
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  header .funcao {
+    font-size: 16px;
+  }
+}
