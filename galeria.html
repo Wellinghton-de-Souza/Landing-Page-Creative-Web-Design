@@ -1,1 +1,232 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeria - Wellinghton</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
 
+  <body>
+    <header>
+      <h1>Galeria</h1>
+
+      <a href="index.html">Início</a>
+    </header>
+
+    <section>
+      <h2 class="GF12">Meus Mundos</h2>
+
+      <div class="Projetos">
+        <div class="Projeto">
+          <h3>Five Nights at Freddy's</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/Michael Afton - Five Night At Fredy.png"
+            alt="Print do Five Night"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=2QZ8YNs2dw4"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Blue Lock</h3>
+          <img width="600" src="/Img/Galeria/Blue Lock.jpeg" alt="Blue Lock" />
+          <a target="_blank" href="https://www.youtube.com/watch?v=Wzu6UxZozyk"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Super Mario World</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/WhatsApp Image 2026-12-08 at 22.32.37.jpeg"
+            alt="Vice Versa Manor"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=F9NMrPrerC0"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Demon Slayer</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/Morte Regonku - Demon Slayer.jpeg"
+            alt="Demon Slayer"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=Wzu6UxZozyk"
+            >Clique aqui para acessar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="Projetos">
+        <div class="Projeto">
+          <h3>Blue Lock</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/image.png"
+            alt="Print do Blue Lock"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=shYSG-bWD_4"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Jujutsu Kaisen</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/WhatsApp Image 2026-12-07 at 01.03.19.jpeg"
+            alt="jujutsu kaisen"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=Wzu6UxZozyk"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Gachiakuta</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/WhatsApp Image 2026-12-07 at 00.59.56.jpeg"
+            alt="Gachiakuta"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=Wzu6UxZozyk"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>The Boxer</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/WhatsApp Image 2026-12-07 at 00.32.58.jpeg"
+            alt="The Boxer"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=xl0GJlXddEE"
+            >Clique aqui para acessar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="Projetos">
+        <div class="Projeto">
+          <h3>Fire Force</h3>
+          <img
+            width="600"
+            src="/Img/Galeria/WhatsApp Image 2026-12-07 at 00.49.29.jpeg"
+            alt="Fire Force"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=Wzu6UxZozyk"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3></h3>
+          <img width="600" src="" alt="" />
+          <a target="_blank" href="">Clique aqui para acessar</a>
+        </div>
+
+        <div class="Projeto">
+          <h3></h3>
+          <img width="600" src="" alt="" />
+          <a target="_blank" href="">Clique aqui para acessar</a>
+        </div>
+
+        <div class="Projeto">
+          <h3></h3>
+          <img width="600" src="" alt="" />
+          <a target="_blank" href="">Clique aqui para acessar</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="modal">
+      <span id="fechar">〇</span>
+      <span id="anterior">&#10094;</span>
+      <img id="modal-img" src="" alt="Foto ampliada" />
+      <span id="proximo">&#10095;</span>
+    </div>
+
+    <!-- Para abrir a imagem / Clicar nela / fechar ela / Apertar para o lado. -->
+    <script>
+      const modal = document.getElementById("modal");
+      const modalImg = document.getElementById("modal-img");
+      const fechar = document.getElementById("fechar");
+      const anterior = document.getElementById("anterior");
+      const proximo = document.getElementById("proximo");
+
+      const fotos = document.querySelectorAll(".Projeto img");
+      let indiceAtual = 0;
+
+      function mostrarFoto(indice) {
+        indiceAtual = indice;
+        modalImg.src = fotos[indiceAtual].src;
+      }
+
+      fotos.forEach((foto, indice) => {
+        foto.addEventListener("click", () => {
+          mostrarFoto(indice);
+          modal.classList.add("aberto");
+        });
+      });
+
+      fechar.addEventListener("click", () => {
+        modal.classList.remove("aberto");
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.classList.remove("aberto");
+        }
+      });
+
+      // Pular para o lado
+      proximo.addEventListener("click", (e) => {
+        e.stopPropagation();
+        let proximoIndice = indiceAtual + 1;
+        if (proximoIndice >= fotos.length) {
+          proximoIndice = 0; // volta pra primeira
+        }
+        mostrarFoto(proximoIndice);
+      });
+
+      anterior.addEventListener("click", (e) => {
+        e.stopPropagation();
+        let anteriorIndice = indiceAtual - 1;
+        if (anteriorIndice < 0) {
+          anteriorIndice = fotos.length - 1; // vai pra última
+        }
+        mostrarFoto(anteriorIndice);
+      });
+
+      // Fechar com ESC e passar com as setinhas do teclado
+      document.addEventListener("keydown", (e) => {
+        if (!modal.classList.contains("aberto")) return;
+
+        if (e.key === "Escape") {
+          modal.classList.remove("aberto");
+        }
+        if (e.key === "ArrowRight") {
+          proximo.click();
+        }
+        if (e.key === "ArrowLeft") {
+          anterior.click();
+        }
+      });
+    </script>
+  </body>
+</html>
