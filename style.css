@@ -225,6 +225,17 @@ button:hover {
   border-radius: 10px;
 }
 
+#modal-img {
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+#modal {
+  border: mone;
+}
+
 #fechar {
   position: absolute;
   top: 20px;
