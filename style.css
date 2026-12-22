@@ -350,3 +350,9 @@ footer {
 img {
   border: 1px solid #ddd;
 }
+
+#anterior.desativada,
+#proximo.desativada {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
