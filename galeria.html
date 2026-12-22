@@ -262,6 +262,19 @@
       function mostrarFoto(indice) {
         indiceAtual = indice;
         modalImg.src = fotos[indiceAtual].src;
+
+        // Apaga a seta quando chega no fim
+        if (indiceAtual === 0) {
+          anterior.classList.add("desativada");
+        } else {
+          anterior.classList.remove("desativada");
+        }
+
+        if (indiceAtual === fotos.length - 1) {
+          proximo.classList.add("desativada");
+        } else {
+          proximo.classList.remove("desativada");
+        }
       }
 
       fotos.forEach((foto, indice) => {
