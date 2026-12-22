@@ -356,3 +356,7 @@ img {
   opacity: 0.2;
   cursor: not-allowed;
 }
+
+#img-teste{
+  border: none;
+}
