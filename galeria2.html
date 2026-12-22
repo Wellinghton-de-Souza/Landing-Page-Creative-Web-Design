@@ -213,30 +213,27 @@
       fechar.addEventListener("click", () => {
         modal.classList.remove("aberto");
       });
-
       modal.addEventListener("click", (e) => {
         if (e.target === modal) {
           modal.classList.remove("aberto");
         }
       });
 
-      // Pular para o lado
+      // Pular para o lado - SEM voltar pra primeira
       proximo.addEventListener("click", (e) => {
         e.stopPropagation();
-        let proximoIndice = indiceAtual + 1;
-        if (proximoIndice >= fotos.length) {
-          proximoIndice = 0; // volta pra primeira
+        if (indiceAtual >= fotos.length - 1) {
+          return;
         }
-        mostrarFoto(proximoIndice);
+        mostrarFoto(indiceAtual + 1);
       });
 
       anterior.addEventListener("click", (e) => {
         e.stopPropagation();
-        let anteriorIndice = indiceAtual - 1;
-        if (anteriorIndice < 0) {
-          anteriorIndice = fotos.length - 1; // vai pra última
+        if (indiceAtual <= 0) {
+          return;
         }
-        mostrarFoto(anteriorIndice);
+        mostrarFoto(indiceAtual - 1);
       });
 
       // Fechar com ESC e passar com as setinhas do teclado
