@@ -539,29 +539,29 @@ button:hover {
     overflow-wrap: anywhere;
     font-size: 16px;
   }
-}
 
-/* Cards da jornada empilhados no celular */
-.Trajetoria-jobs {
-  flex-direction: column;
-  align-items: center;
-  gap: 56px;
-  padding: 60px 20px 40px;
-}
+  /* Cards da jornada empilhados no celular */
+  .Trajetoria-jobs {
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+    padding: 60px 20px 40px;
+  }
 
-.Trajetoria-jobs::before {
-  display: none;
-}
+  .Trajetoria-jobs::before {
+    display: none;
+  }
 
-[class*="Trajetoria-job-"] {
-  width: min(320px, 100%);
-  height: auto;
-  min-height: 350px;
-  flex: none;
-}
+  [class*="Trajetoria-job-"] {
+    width: min(320px, 100%);
+    height: auto;
+    min-height: 350px;
+    flex: none;
+  }
 
-.jornada-logo {
-  width: auto;
-  max-width: 80%;
-  object-fit: contain;
+  .jornada-logo {
+    width: auto;
+    max-width: 80%;
+    object-fit: contain;
+  }
 }
