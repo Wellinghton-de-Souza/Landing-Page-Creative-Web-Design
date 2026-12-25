@@ -8,6 +8,9 @@ body {
   background-color: #222;
   color: #fff;
   font-family: "Montserrat";
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .light {
@@ -42,11 +45,18 @@ footer {
 
 section {
   border-bottom: 1px solid #555;
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+  align-items: center;
+  text-align: center;
 }
 
 .linha {
   display: flex;
-  justify-content: space-between; /* um pra esquerda, outro pra direita */
+  justify-content: space-between;
   align-items: center;
 }
 
@@ -57,8 +67,7 @@ section {
   border: none;
 }
 
-ul,
-ol {
+ul {
   margin-left: 20px;
 }
 
@@ -75,6 +84,7 @@ ol {
 
 img {
   max-width: 100%;
+  border: 1px solid #ddd;
 }
 
 a {
@@ -88,11 +98,6 @@ a:hover {
 
 .light a:hover {
   color: #555;
-}
-
-footer {
-  align-items: center;
-  text-align: center;
 }
 
 .amarelo {
@@ -140,6 +145,7 @@ button:hover {
   margin-bottom: 16px;
 }
 
+/* Projetos */
 .Projetos {
   display: flex;
   gap: 20px;
@@ -180,28 +186,7 @@ button:hover {
   margin-top: 10px;
 }
 
-@media (max-width: 700px) {
-  .Projetos {
-    flex-direction: column;
-  }
-}
-
-@media (max-width: 700px) {
-  header {
-    flex-direction: column;
-    text-align: center;
-    gap: 12px;
-  }
-
-  header h1 {
-    font-size: 22px;
-  }
-
-  header .funcao {
-    font-size: 16px;
-  }
-}
-
+/* Modal */
 #modal {
   display: none;
   position: fixed;
@@ -213,6 +198,7 @@ button:hover {
   justify-content: center;
   align-items: center;
   z-index: 100;
+  border: none;
 }
 
 #modal.aberto {
@@ -230,10 +216,6 @@ button:hover {
   outline: none;
   box-shadow: none;
   background: transparent;
-}
-
-#modal {
-  border: mone;
 }
 
 #fechar {
@@ -264,6 +246,17 @@ button:hover {
   right: 20px;
 }
 
+#anterior.desativada,
+#proximo.desativada {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+#img-teste {
+  border: none;
+}
+
+/* About */
 .about-geral {
   display: flex;
   flex-direction: row;
@@ -314,21 +307,191 @@ button:hover {
   padding: 10px 40px;
 }
 
-body {
-  min-height: 100vh;
+/* Trajetória */
+.Trajetoria {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  padding: 0 0 0 500px;
 }
 
-section {
-  flex: 1;
+/*Aqui foi de zoeira, so para alterar uma unica palavra*/
+.Trajetoria-color {
+  color: aqua;
+  display: block;
+  text-align: center;
 }
 
-footer {
-  margin-top: auto;
+/* Adicionando o background Gradiente*/
+.backjor {
+  background: linear-gradient(
+    135deg,
+    #030f29 0%,
+    #140f45 45%,
+    #211360 70%,
+    #040a24 100%
+  );
 }
 
+.Trajetoria-jobs {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: relative;
+  padding-top: 60px;
+}
+
+/* linha atravessando em cima dos cards */
+.Trajetoria-jobs::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: 3%;
+  right: 3%;
+  height: 3px;
+  background: #2b93fb;
+  border-radius: 10px;
+}
+
+/* cor de cada card, declarada uma vez só */
+.Trajetoria-job-1 {
+  --cor: #2b93fb;
+}
+.Trajetoria-job-2 {
+  --cor: #bb2bfb;
+}
+.Trajetoria-job-3 {
+  --cor: #2bfb6b;
+}
+.Trajetoria-job-4 {
+  --cor: white;
+}
+.Trajetoria-job-5 {
+  --cor: #f72bfb;
+}
+
+[class*="Trajetoria-job-"] {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 74px 41px rgba(0, 0, 0, 0.27);
+  border: solid 2px var(--cor);
+  border-radius: 15px;
+  height: 350px;
+  width: 238px;
+  gap: 10px;
+  background-image: url("/Img/k.enc");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Adicionando o quadradinho no meio da borda de cima */
+[class*="Trajetoria-job-"]::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 45px; /*Quadrado de cima Altura.*/
+  height: 16px; /*Quadrado de cima Largura.*/
+  border: 2px solid var(--cor);
+  border-radius: 6px;
+  background: #0a0630;
+  z-index: 2;
+}
+
+/* Adicionando as bolinha na linha de cima */
+[class*="Trajetoria-job-"]::after {
+  content: "";
+  position: absolute;
+  top: -44px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 18px;
+  background: #dddddd;
+  border: 3px solid white;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* última bolinha acesa da linha, deixando as outras cinzas ( Muda a cor qualquer coisa.)*/
+.Trajetoria-job-5::after {
+  background: #2b93fb;
+  box-shadow:
+    0 0 12px #2b93fb,
+    0 0 24px #2b93fb;
+}
+
+.jornada-logo {
+  height: 50px;
+  border-radius: 4px;
+}
+
+.cargo,
+.duracao {
+  font-weight: bold;
+}
+
+.empresa {
+  border-bottom: solid 2px #ddd;
+  padding-bottom: 15px;
+  font-weight: bold;
+}
+
+.data {
+  font-size: 13px;
+}
+
+.calen-date,
+.ampu-date {
+  display: flex;
+  align-items: center;
+}
+
+.calen-date {
+  gap: 10px;
+}
+
+.ampu-date {
+  gap: 13px;
+}
+
+.img-jornada {
+  width: 20px;
+  height: 20px;
+  border: none;
+}
+
+.img-ampulheta {
+  width: 15px;
+  height: 15px;
+  border: none;
+}
+
+/* Parte responsiva para diferentes dispositiveis. */
 @media (max-width: 700px) {
+  .Projetos {
+    flex-direction: column;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  header .funcao {
+    font-size: 16px;
+  }
+
   .about-geral {
     flex-direction: column;
   }
@@ -345,18 +508,4 @@ footer {
     overflow-wrap: anywhere;
     font-size: 16px;
   }
-}
-
-img {
-  border: 1px solid #ddd;
-}
-
-#anterior.desativada,
-#proximo.desativada {
-  opacity: 0.2;
-  cursor: not-allowed;
-}
-
-#img-teste{
-  border: none;
 }
