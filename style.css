@@ -486,6 +486,15 @@ button:hover {
     flex-direction: column;
   }
 
+  .Sobre {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+
+  .menu {
+    gap: 16px;
+  }
+
   header {
     flex-direction: column;
     text-align: center;
