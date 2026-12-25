@@ -309,10 +309,18 @@ button:hover {
 
 /* Trajetória */
 .Trajetoria {
+  text-align: center;
+}
+
+/* Header da jornada em três colunas: vazia, título e Início */
+.backjor header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.header-inicio {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0 0 0 500px;
+  justify-content: flex-end;
 }
 
 /*Aqui foi de zoeira, so para alterar uma unica palavra*/
@@ -382,7 +390,7 @@ button:hover {
   height: 350px;
   width: 238px;
   gap: 10px;
-  background-image: url("/Img/k.enc");
+  background-image: url("Img/Default/k.enc");
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
@@ -484,6 +492,20 @@ button:hover {
     gap: 12px;
   }
 
+  /* Header da jornada no celular: uma coluna só */
+  .backjor header {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .header-vazio {
+    display: none;
+  }
+
+  .header-inicio {
+    justify-content: center;
+  }
+
   header h1 {
     font-size: 22px;
   }
@@ -508,4 +530,29 @@ button:hover {
     overflow-wrap: anywhere;
     font-size: 16px;
   }
+}
+
+/* Cards da jornada empilhados no celular */
+.Trajetoria-jobs {
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+  padding: 60px 20px 40px;
+}
+
+.Trajetoria-jobs::before {
+  display: none;
+}
+
+[class*="Trajetoria-job-"] {
+  width: min(320px, 100%);
+  height: auto;
+  min-height: 350px;
+  flex: none;
+}
+
+.jornada-logo {
+  width: auto;
+  max-width: 80%;
+  object-fit: contain;
 }
