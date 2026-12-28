@@ -568,6 +568,48 @@ button:hover {
   }
 }
 
+@media (max-width: 600px) {
+  .linha {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .menu {
+    order: -1;
+    display: flex;
+    gap: 24px;
+  }
+
+  .Sobre {
+    order: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu a {
+    border: 1px solid rgb(255 255 255 / 25%);
+    border-radius: 999px;
+    padding: 8px 16px;
+    text-decoration: none;
+  }
+}
+
+.menu a:hover {
+  border-color: #4caf50;
+  color: #4caf50;
+}
+
+@media (max-width: 600px) {
+  .Descricao {
+    text-align: center;
+  }
+}
+
+.Sobre {
+  margin-bottom: 8px;
+}
+
 /* CSS das Frases */
 
 .Frases {
