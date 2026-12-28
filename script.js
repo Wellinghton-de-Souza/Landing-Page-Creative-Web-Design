@@ -33,6 +33,7 @@ elemBotãoInformações.addEventListener("click", function () {
 
   if (elemInformações.classList.contains("visivel")) {
     elemBotãoInformações.textContent = "Ocultar Informações";
+    elemInformações.scrollIntoView({ behavior: "smooth" });
   } else {
     elemBotãoInformações.textContent = "Exibir Informações";
   }
