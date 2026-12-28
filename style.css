@@ -567,3 +567,46 @@ button:hover {
     object-fit: contain;
   }
 }
+
+/* CSS das Frases */
+
+.Frases {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  color: #a8bfa8;
+  font-size: 14px;
+}
+
+blockquote {
+  width: fit-content;
+  max-width: min(100%, 360px);
+  margin: 0;
+  padding: 20px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  box-shadow:
+    inset 0 -3em 3em rgb(0 200 0 / 30%),
+    0 0 0 2px white,
+    0.3em 0.3em 1em rgb(200 0 0 / 60%);
+}
+
+blockquote q {
+  font-family: "Lora", serif;
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.recuo {
+  margin-left: 22px;
+}
+
+.recuo2 {
+  margin-left: 44px;
+}
